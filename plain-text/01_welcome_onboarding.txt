@@ -1,0 +1,4 @@
+Welcome aboard, {{first_name}}
+
+Your workspace {{workspace_name}} is live.
+Open workspace: {{workspace_url}}

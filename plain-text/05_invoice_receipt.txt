@@ -1,0 +1,3 @@
+Payment receipt #{{invoice_number}}
+Total paid: $49.00 USD
+Download PDF: {{invoice_pdf_url}}
